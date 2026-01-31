@@ -1,0 +1,9 @@
+<script>
+    let scale = 1;
+    const rakete = document.getElementById("rakete");
+
+    rakete.addEventListener("click", () => {
+        scale += 0.2;
+        rakete.style.transform = `scale(${scale}) rotate(${Math.random()*20 - 10}deg)`;
+    });
+</script>
